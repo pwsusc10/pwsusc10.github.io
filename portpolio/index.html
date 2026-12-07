@@ -23,6 +23,8 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<a class="skip-link" href="#top">본문으로 건너뛰기</a>
+<div class="scroll-progress" aria-hidden="true"></div>
 
 <header class="top">
   <div class="container">
@@ -57,10 +59,9 @@
       <div class="hero-grid">
         <div class="reveal">
           <div class="eyebrow">Portfolio / 2026</div>
-          <h1>센서에서 화면까지,<br>장치가 믿을 수 있게 동작하도록.
-            <span class="name">홍성표<small>Hong Sungpyo</small></span>
+          <h1><span class="name">홍성표<small>Hong Sungpyo</small></span>
           </h1>
-          <p class="sub">STM32·ESP32 기반 펌웨어와 장치 GUI를 개발하는 Embedded / Software Developer 홍성표입니다.</p>
+          <p class="sub"><b>Embedded / Software Developer</b><br>STM32·ESP32 기반 펌웨어와 장치 GUI를 개발합니다.</p>
           <div class="meta-row">
             <span>🎂 1998.09.30</span>
             <a href="mailto:pwsusc10@gmail.com">✉️ pwsusc10@gmail.com</a>
@@ -94,7 +95,6 @@
       <div class="section-head reveal">
         <div class="eyebrow">About</div>
         <h2>Profile</h2>
-        <p>하드웨어와 맞닿은 소프트웨어를 만들고, 직접 재현해서 검증합니다.</p>
       </div>
       <ul class="profile-list">
         <li class="reveal"><strong>FIRMWARE</strong>STM32·ESP32 기반으로 센서 통신, FreeRTOS Task 설계, UART/DMA 수신, CAN 주기 송신, 장치 GUI를 개발했습니다.</li>
@@ -110,7 +110,6 @@
       <div class="section-head reveal">
         <div class="eyebrow">Career</div>
         <h2>Experience</h2>
-        <p>현업에서 차량용 센서 모듈과 휴대용 탐지기의 소프트웨어를 맡고 있습니다.</p>
       </div>
       <div class="entry reveal">
         <div class="when"><b>이비티 주식회사</b>2025.10.13 ~ 현재</div>
@@ -166,7 +165,7 @@
       <div class="section-head reveal">
         <div class="eyebrow">Selected Projects</div>
         <h2>Projects</h2>
-        <p>카드를 펼치면 구현과 문제 해결 요약을, Project Detail을 누르면 아키텍처·담당 업무·성과·회고까지 정리된 상세 페이지를 볼 수 있습니다.</p>
+        <p>카드를 펼치면 요약을, Project Detail에서 상세 내용을 볼 수 있습니다.</p>
       </div>
 
       <div class="filters reveal" role="group" aria-label="프로젝트 분류">
@@ -425,7 +424,6 @@
       <div class="section-head reveal">
         <div class="eyebrow">Technical Skills</div>
         <h2>Skills</h2>
-        <p>프로젝트에서 직접 사용한 기술입니다.</p>
       </div>
       <div class="skills">
         <div class="skill-group reveal">
@@ -479,8 +477,8 @@
   <section class="block contact" id="contact">
     <div class="container reveal">
       <div class="eyebrow">Contact</div>
-      <h2>Let's <span>talk</span>.</h2>
-      <p style="color:var(--muted-fg);margin:0">임베디드·소프트웨어 개발에 관한 이야기라면 언제든 연락 주세요.</p>
+      <h2>연락처</h2>
+      <p class="contact-note">이메일로 연락 주세요.</p>
       <a class="mail" href="mailto:pwsusc10@gmail.com">pwsusc10@gmail.com</a>
       <div class="actions">
         <a class="btn primary" href="mailto:pwsusc10@gmail.com">메일 보내기</a>
@@ -508,32 +506,6 @@
   </div>
 </footer>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-
-  document.getElementById("theme").addEventListener("click", function () {
-    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-    document.documentElement.dataset.theme = next;
-    localStorage.setItem("theme", next);
-  });
-
-  var filters = document.querySelectorAll(".filter");
-  filters.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var f = btn.dataset.filter;
-      filters.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
-      document.querySelectorAll(".project").forEach(function (p) {
-        p.hidden = f !== "all" && p.dataset.cat !== f;
-      });
-    });
-  });
-
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.12 });
-  document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
-</script>
+<script src="assets/site.js"></script>
 </body>
 </html>

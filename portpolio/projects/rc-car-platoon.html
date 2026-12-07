@@ -22,6 +22,8 @@
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
+<a class="skip-link" href="#top">본문으로 건너뛰기</a>
+<div class="scroll-progress" aria-hidden="true"></div>
 
 <header class="top">
   <div class="container">
@@ -159,19 +161,6 @@
   </div>
 </footer>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-  document.getElementById("theme").addEventListener("click", function () {
-    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-    document.documentElement.dataset.theme = next;
-    localStorage.setItem("theme", next);
-  });
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.08 });
-  document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
-</script>
+<script src="../assets/site.js"></script>
 </body>
 </html>
