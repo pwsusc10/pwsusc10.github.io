@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CISCO Innovation Challenge | 홍성표 Portfolio</title>
+<meta name="description" content="AI·IoT로 무단 투기 쓰레기를 탐지하고 봉사자를 연결하는 친환경 스마트 플랫폼">
+<meta property="og:title" content="CISCO Innovation Challenge | 홍성표 Portfolio">
+<meta property="og:description" content="AI·IoT로 무단 투기 쓰레기를 탐지하고 봉사자를 연결하는 친환경 스마트 플랫폼">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script>
+  (function () {
+    var t = localStorage.getItem("theme");
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="container">
+    <a class="logo" href="../" aria-label="포트폴리오 홈">홍성표</a>
+    <nav class="links" aria-label="섹션">
+      <a href="#overview">Overview</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#role">Role</a>
+      <a href="#troubleshooting">Troubleshooting</a>
+      <a href="#learnings">Learnings</a>
+    </nav>
+    <div class="top-actions">
+      <a class="icon-btn" href="mailto:pwsusc10@gmail.com" aria-label="이메일 보내기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      </a>
+      <button class="icon-btn" id="theme" type="button" aria-label="테마 전환">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="detail-hero">
+    <div class="container">
+      <a class="back" href="../#projects">← 프로젝트 목록으로</a>
+      <div class="cover reveal">
+        <div class="badges"><span class="badge">WEB</span><span class="badge">팀장</span><span class="badge award">장려상</span></div>
+        <span class="title-script">Cisco Challenge.</span><span class="num">08</span>
+      </div>
+      <div class="reveal">
+        <div class="eyebrow">Project 08</div>
+        <h1>CISCO Innovation Challenge</h1>
+        <p class="tagline">AI·IoT로 무단 투기 쓰레기를 탐지하고 봉사자를 연결하는 친환경 스마트 플랫폼</p>
+      </div>
+      <div class="meta-cards reveal">
+        <div class="status"><div class="label">PERIOD</div><div class="value">2025.02 ~ 2025.04 (3개월)</div></div>
+        <div class="status"><div class="label">TEAM</div><div class="value">Splunk 1명 / Frontend 2명 / Embedded 2명 / AI 1명 (총 6명)</div></div>
+        <div class="status"><div class="label">STACK</div><div class="chips"><span class="chip">Vue 3</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span><span class="chip">Figma</span><span class="chip">REST API</span><span class="chip">Webex API</span></div></div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="doc-section" id="overview">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow"><b>01</b>Overview</div>
+        <h2>프로젝트 요약</h2>
+      </div>
+      <div class="reveal"><ul class="lead-list"><li>무단 투기 쓰레기 지역을 빠르게 파악하고, 정리가 필요한 지역과 봉사자를 연결해 실제 환경 개선 활동으로 이어지도록 하는 플랫폼을 기획</li><li>AI·IoT에서 수집한 현장 데이터를 Cisco Splunk로 모니터링·분석하고, 사용자가 이해하기 쉬운 Web GUI로 제공하는 구조를 구성</li></ul><div class="goal"><small>GOAL</small>탐지 → 분석 → 사용자 확인 → 봉사자 연결까지 이어지는 하나의 데모 시스템을 해커톤 기간 내 구현</div></div>
+    </div>
+  </section>
+  <section class="doc-section" id="architecture">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow"><b>02</b>Architecture</div>
+        <h2>시스템 구성</h2>
+      </div>
+      <div class="reveal"><figure class="arch-figure"><a href="arch/cisco-challenge.svg" target="_blank" rel="noopener"><img src="arch/cisco-challenge.svg" alt="CISCO Innovation Challenge 시스템 구성도" loading="lazy"></a></figure><div class="kv-grid"><div class="kv"><b>AI / IoT</b>Raspberry Pi 5 기반 객체 탐지 및 센서 데이터 수집</div><div class="kv"><b>Monitoring</b>Cisco Splunk 기반 데이터 모니터링·분석</div><div class="kv"><b>Web</b>Vue 3 / Vite / Tailwind CSS 기반 GUI</div><div class="kv"><b>API</b>RESTful API 기반 탐지·활동 데이터 연동</div><div class="kv"><b>External</b>Webex API 알림 전송 데모</div><div class="kv"><b>개인 기여 범위</b>Web GUI와 팀 운영. AI·IoT·Splunk 구현은 팀 전체 시스템 구성으로 개인 구현과 구분</div></div></div>
+    </div>
+  </section>
+  <section class="doc-section" id="role">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow"><b>03</b>My Role</div>
+        <h2>담당한 부분</h2>
+      </div>
+      <div class="reveal"><ul class="role-grid"><li>팀장으로서 팀원별 역할 분배, 전체 일정과 진행 상황 관리</li><li>Figma로 Web 화면 구성과 사용자 흐름 설계</li><li>Vue 3 기반 지도, 쓰레기 탐지 현황, 봉사자 매칭, 활동 내역 등 주요 사용자 화면 전반 구현</li><li>AI·IoT에서 생성된 데이터를 Web에서 사용할 수 있도록 REST API 연동</li><li>Webex API를 연동해 데모 수준의 알림 전송 기능 구현</li></ul></div>
+    </div>
+  </section>
+  <section class="doc-section" id="implementation">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow"><b>04</b>Implementation</div>
+        <h2>핵심 구현</h2>
+      </div>
+      <div class="reveal"><div class="impl"><div class="impl-card"><h3>탐지 데이터 Web GUI</h3><ul><li>시스템 내부의 AI·IoT·Splunk 데이터를 사용자가 직접 이해할 수 있는 형태로 변환해 지도와 탐지 현황 중심의 GUI로 구성</li><li>봉사자 매칭과 활동 내역까지 같은 흐름에서 확인할 수 있도록 화면을 연결해 탐지 결과가 실제 활동으로 이어지는 서비스 흐름 표현</li></ul></div><div class="impl-card"><h3>Figma 기반 UI 설계</h3><ul><li>해커톤 구현 전에 주요 화면과 사용자 흐름을 Figma로 정리</li><li>지도·탐지 현황·봉사자 정보처럼 성격이 다른 데이터를 한 서비스에서 확인할 수 있도록 화면별 정보 목적을 분리</li></ul></div><div class="impl-card"><h3>Webex 알림 연동</h3><ul><li>Webex API를 활용해 알림 전송 기능을 데모 수준으로 구현</li><li>깊은 협업 기능까지 확장하기보다 해커톤 시연에 필요한 연동 범위만 구현</li></ul></div></div></div>
+    </div>
+  </section>
+  <section class="doc-section" id="troubleshooting">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow"><b>05</b>Troubleshooting</div>
+        <h2>문제 해결 경험</h2>
+      </div>
+      <div class="reveal"><div class="trouble"><article class="trouble-card"><header><span class="kind">기술</span><h3>제한된 기간의 외부 API 연동</h3></header><div class="steps"><div class="step"><span class="tag">CONTEXT</span><div>핵심 GUI 외에도 Cisco 기술 활용을 보여주기 위한 Webex 연동이 필요했음</div></div><div class="step"><span class="tag">ACTION</span><div>기능 범위를 알림 전송으로 제한하고 Webex API를 연결해 전체 서비스 흐름을 해치지 않는 수준의 데모 구현</div></div><div class="step result"><span class="tag">RESULT</span><div>과도한 기능 확장 없이 대회 시연에 필요한 외부 서비스 연동을 완료</div></div></div></article><article class="trouble-card"><header><span class="kind">기술 외</span><h3>팀원 대부분의 Web 경험 부족</h3></header><div class="steps"><div class="step"><span class="tag">PROBLEM</span><div>팀원 대부분이 Web 개발 경험이 없어 역할을 단순히 기술 분야별로 나누기 어려웠음</div></div><div class="step"><span class="tag">ACTION</span><div>각 팀원의 경험과 가능한 업무를 기준으로 AI / IoT / Splunk / Web 역할을 분배하고, 전체 일정을 관리하면서 진행 상황을 조율</div></div><div class="step result"><span class="tag">RESULT</span><div>팀 내 경험 편차가 있는 상황에서도 최종 결과물을 완성해 장려상 수상</div></div></div></article></div></div>
+    </div>
+  </section>
+  <section class="doc-section" id="results">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow"><b>06</b>Results</div>
+        <h2>성과</h2>
+      </div>
+      <div class="reveal"><div class="results"><div class="result-card">팀장 겸 Frontend 담당으로 역할 분배와 전체 일정을 관리하고 Vue 3 기반 Web GUI 전반 구현</div><div class="result-card">지도·쓰레기 탐지 현황·봉사자 매칭·활동 내역 등 주요 사용자 화면을 개발하고 REST API로 팀 시스템의 탐지 데이터를 연동</div><div class="result-card">Webex API를 활용한 알림 전송 데모까지 구현해 최종 결과물을 완성하고 2025 CISCO Innovation Challenge 장려상 수상</div></div></div>
+    </div>
+  </section>
+  <section class="doc-section" id="stack">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow"><b>07</b>Tech Stack</div>
+        <h2>기술 스택</h2>
+      </div>
+      <div class="reveal"><div class="stack-table"><div class="stack-row"><b>FrontEnd</b><div class="chips"><span class="chip">Vue 3</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span></div></div><div class="stack-row"><b>Design</b><div class="chips"><span class="chip">Figma</span></div></div><div class="stack-row"><b>API / Integration</b><div class="chips"><span class="chip">RESTful API</span><span class="chip">Webex API</span></div></div><div class="stack-row"><b>Code Quality</b><div class="chips"><span class="chip">ESLint</span><span class="chip">Prettier</span></div></div><div class="stack-row"><b>Project System</b><div class="chips"><span class="chip">Raspberry Pi 5</span><span class="chip">AI Object Detection</span><span class="chip">Cisco Splunk (팀 전체 구성)</span></div></div></div></div>
+    </div>
+  </section>
+  <section class="doc-section" id="learnings">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow"><b>08</b>Retrospective</div>
+        <h2>배운 점 · 회고</h2>
+      </div>
+      <div class="reveal"><ul class="learn"><li>팀 전체 시스템 기술을 모두 개인 기술처럼 나열하기보다 <b>내가 직접 구현한 Web 영역과 팀 시스템 영역을 명확히 구분하는 것이 프로젝트 기여도를 설명하는 데 중요</b>하다고 판단함</li><li>해커톤에서는 모든 기능을 완성도 높게 확장하기보다 핵심 사용자 흐름과 시연 가능한 범위를 먼저 완성하는 것이 중요했음</li><li>팀장 역할에서는 직접 모든 영역을 개발하는 것보다 팀원의 경험을 파악하고 현실적으로 수행 가능한 역할을 배분하는 것이 핵심이었음</li><li><b>성과:</b> 2025 CISCO Innovation Challenge 장려상 수상</li></ul></div>
+    </div>
+  </section>
+  <div class="container">
+    <nav class="pager" aria-label="다른 프로젝트"><a class="prev" href="travelmate.html"><small>← PREV</small><b>TravelMate</b></a></nav>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="who">
+      <b>홍성표</b> · Embedded / Software Developer<br>
+      Copyright © <span id="year">2026</span> Hong Sungpyo. All rights reserved.
+    </div>
+    <div class="links">
+      <a href="../">Portfolio</a>
+      <a href="https://github.com/pwsusc10" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:pwsusc10@gmail.com">Email</a>
+      <a href="#top">Top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("theme").addEventListener("click", function () {
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem("theme", next);
+  });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+</script>
+</body>
+</html>

@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>홍성표 | Embedded / Software Developer</title>
+<meta name="description" content="STM32·ESP32 기반 펌웨어와 장치 GUI를 개발하는 Embedded / Software Developer 홍성표의 포트폴리오">
+<meta property="og:title" content="홍성표 | Embedded / Software Developer">
+<meta property="og:description" content="STM32·ESP32 기반 센서 통신, FreeRTOS, UART/DMA, HS-CAN, 장치 GUI 개발">
+<meta property="og:image" content="https://pwsusc10.github.io/portpolio/profile.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script>
+  (function () {
+    var t = localStorage.getItem("theme");
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="container">
+    <a class="logo" href="#top" aria-label="맨 위로">홍성표</a>
+    <nav class="links" aria-label="섹션">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <a class="icon-btn" href="mailto:pwsusc10@gmail.com" aria-label="이메일 보내기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      </a>
+      <a class="icon-btn" href="https://github.com/pwsusc10" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+      </a>
+      <button class="icon-btn" id="theme" type="button" aria-label="테마 전환">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="reveal">
+          <div class="eyebrow">Portfolio / 2026</div>
+          <h1>센서에서 화면까지,<br>장치가 믿을 수 있게 동작하도록.
+            <span class="name">홍성표<small>Hong Sungpyo</small></span>
+          </h1>
+          <p class="sub">STM32·ESP32 기반 펌웨어와 장치 GUI를 개발하는 Embedded / Software Developer 홍성표입니다.</p>
+          <div class="meta-row">
+            <span>🎂 1998.09.30</span>
+            <a href="mailto:pwsusc10@gmail.com">✉️ pwsusc10@gmail.com</a>
+            <a href="https://github.com/pwsusc10" target="_blank" rel="noopener">🐱 github.com/pwsusc10</a>
+          </div>
+        </div>
+        <img class="photo reveal" src="profile.jpg" alt="홍성표 프로필 사진" width="354" height="472">
+      </div>
+
+      <div class="status-grid reveal">
+        <div class="status">
+          <div class="label">CURRENTLY</div>
+          <div class="value"><span class="dot"></span>이비티 주식회사 · SW 개발
+            <small>2025.10 ~ 현재</small>
+          </div>
+        </div>
+        <div class="status">
+          <div class="label">FOCUS</div>
+          <div class="chips">
+            <span class="chip">STM32</span><span class="chip">ESP32</span><span class="chip">FreeRTOS</span>
+            <span class="chip">UART / DMA</span><span class="chip">HS-CAN</span><span class="chip">Python / Qt</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="block" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">About</div>
+        <h2>Profile</h2>
+        <p>하드웨어와 맞닿은 소프트웨어를 만들고, 직접 재현해서 검증합니다.</p>
+      </div>
+      <ul class="profile-list">
+        <li class="reveal"><strong>FIRMWARE</strong>STM32·ESP32 기반으로 센서 통신, FreeRTOS Task 설계, UART/DMA 수신, CAN 주기 송신, 장치 GUI를 개발했습니다.</li>
+        <li class="reveal"><strong>VERIFICATION</strong>차량용 유독가스 센서 모듈에서 5종 센서의 수집·검증·상태 진단을 구현하고, Python/Qt 센서 모사 프로그램으로 무응답·데이터 끊김·CRC 오류를 재현해 Fault Handling을 검증했습니다.</li>
+        <li class="reveal"><strong>DELIVERY</strong>휴대용 드론 탐지기의 기존 코드에 탐지 주파수 프로토콜과 가로형 GUI를 추가해 3세트 납품에 반영했습니다. ClassConnect에서는 실제 사용자 피드백 반영과 오류 모니터링·운영 대응을 담당했습니다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="block" id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Career</div>
+        <h2>Experience</h2>
+        <p>현업에서 차량용 센서 모듈과 휴대용 탐지기의 소프트웨어를 맡고 있습니다.</p>
+      </div>
+      <div class="entry reveal">
+        <div class="when"><b>이비티 주식회사</b>2025.10.13 ~ 현재</div>
+        <div>
+          <h3>SW 개발</h3>
+          <div class="role">펌웨어 · 장치 GUI · 검증 도구</div>
+          <div class="sublabel">주요 성과</div>
+          <ul>
+            <li><b>차량용 유독가스 탐지 센서 모듈</b> — STM32L496 + FreeRTOS 기반으로 CO/HCl/C6H6/NH3/SO2 센서의 UART 데이터를 수집하고, DMA·CRC-16·Fault Handling을 적용해 HS-CAN으로 ECU에 전달하는 펌웨어 개발</li>
+            <li><b>휴대용 드론 탐지기</b> — ESP32-S3 Display Board에서 RF Scanner의 UART 바이너리 프로토콜을 파싱하고, 2.4인치 TFT 화면에 드론 기종·주파수·신호세기를 표시하는 GUI 개발</li>
+          </ul>
+          <div class="sublabel">사용 기술</div>
+          <div class="chips">
+            <span class="chip">STM32L496</span><span class="chip">ESP32-S3</span><span class="chip">C / C++</span><span class="chip">FreeRTOS</span>
+            <span class="chip">UART / DMA</span><span class="chip">HS-CAN</span><span class="chip">CRC-16</span><span class="chip">TFT_eSPI</span><span class="chip">Python / Qt</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="block" id="education">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Education</div>
+        <h2>Education</h2>
+      </div>
+      <div class="entry reveal">
+        <div class="when"><b>아주대학교</b>2018.03 ~ 2025.02</div>
+        <div>
+          <h3>소프트웨어학과 졸업</h3>
+          <div class="role">학사</div>
+          <div class="sublabel">주요 활동</div>
+          <ul>
+            <li>캡스톤 디자인 프로젝트 <b>TravelMate</b> — 인기상</li>
+            <li>코딩 트레이너 멘토링 플랫폼 <b>ClassConnect</b> 두 학기 실서비스 운영</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry reveal">
+        <div class="when"><b>삼성청년 SW·AI 아카데미</b>SSAFY</div>
+        <div>
+          <h3>Embedded · IoT · Web 프로젝트 수행</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="block" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Selected Projects</div>
+        <h2>Projects</h2>
+        <p>카드를 펼치면 구현과 문제 해결 요약을, Project Detail을 누르면 아키텍처·담당 업무·성과·회고까지 정리된 상세 페이지를 볼 수 있습니다.</p>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="프로젝트 분류">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-filter="embedded" aria-pressed="false">Embedded</button>
+        <button class="filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+      </div>
+
+      <div class="projects">
+
+        <article class="project reveal" data-cat="embedded">
+          <div class="cover">
+            <div class="badges"><span class="badge">EMBEDDED</span><span class="badge">이비티</span></div>
+            <span class="title-script">Toxic Gas Sensor.</span><span class="num">01</span>
+          </div>
+          <div class="body">
+            <h3>유독가스 탐지 센서 개발</h3>
+            <p class="tagline">CO·HCl·C6H6·NH3·SO2 센서 데이터를 수집·검증해 ECU로 전달하는 차량용 센서 모듈</p>
+            <dl class="facts"><dt>기간</dt><dd>2026.01 ~ 2026.08 (8개월)</dd><dt>인원</dt><dd>HW 1 / SW 1 / 기구 1 / 시험 1 / PM 1 (총 5명)</dd></dl>
+            <div class="chips"><span class="chip">STM32L496</span><span class="chip">C</span><span class="chip">FreeRTOS</span><span class="chip">UART/DMA</span><span class="chip">HS-CAN</span><span class="chip">CRC-16</span><span class="chip">Python/Qt</span></div>
+            <details class="more">
+              <summary>구현 · 문제 해결 <span class="chev">▾</span></summary>
+              <div class="sublabel">담당 역할 및 구현</div>
+              <ul>
+                <li>SW 담당으로 센서별 UART 프로토콜 분석, 데이터 수집·파싱, CRC-16 검증, 통신 이상 판정 및 CAN 송신 펌웨어 구현</li>
+                <li>센서별 응답시간과 프레임 길이 차이를 고려해 처음부터 수집 Task를 독립적으로 구성하고, CAN 송신 Task와 분리</li>
+                <li>센서별로 정해진 응답 길이를 DMA Normal Mode로 수신해 CPU가 수신 완료를 기다리는 시간을 줄이고 다른 Task가 실행될 수 있도록 구성</li>
+                <li>통합 센서 데이터를 1000 ms 주기로 송신하고, 무응답 시 마지막 정상값을 계속 전달하지 않도록 Fail 상태와 데이터 유효 여부 처리</li>
+              </ul>
+              <div class="sublabel">문제 해결 및 검증</div>
+              <ul>
+                <li>센서 요청–응답 시간을 100회 이상 반복 측정해 센서별 응답 특성을 확인하고 통신 대기·이상 판정 기준 설정</li>
+                <li>실제 센서에서 반복 재현하기 어려운 장애를 시험하기 위해 Python/Qt 기반 UART 센서 모사 프로그램 제작</li>
+                <li>정상 응답·무응답·응답 중간 데이터 끊김·잘못된 CRC·비정상 프레임을 주입해 타임아웃, CRC 검증, Fail 전환 동작 확인</li>
+                <li>정상 조건의 100회 이상 통신 시험에서 문제 없이 동작하고, 5종 센서 처리 중 1000 ms 송신 주기가 유지되는 것을 확인</li>
+                <li>후속 연동 시험(2026.09.30)에서 HS-CAN 500 kbit/s 수신 확인</li>
+              </ul>
+            </details>
+            <div class="actions"><a class="btn primary" href="projects/toxic-gas.html">Project Detail →</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="embedded">
+          <div class="cover">
+            <div class="badges"><span class="badge">EMBEDDED</span><span class="badge">이비티</span><span class="badge award">3세트 납품</span></div>
+            <span class="title-script">Drone Detector.</span><span class="num">02</span>
+          </div>
+          <div class="body">
+            <h3>휴대용 드론 탐지기 개발</h3>
+            <p class="tagline">RF Scanner의 탐지 정보를 표시하는 ESP32-S3 기반 휴대용 탐지기 Display SW</p>
+            <dl class="facts"><dt>기간</dt><dd>2025.10 ~ 2026.01 (4개월)</dd><dt>인원</dt><dd>HW 1 / SW 1 (총 2명)</dd></dl>
+            <div class="chips"><span class="chip">ESP32-S3</span><span class="chip">C/C++</span><span class="chip">Arduino</span><span class="chip">FreeRTOS</span><span class="chip">UART</span><span class="chip">TFT_eSPI</span><span class="chip">Figma</span><span class="chip">CRC-16</span></div>
+            <details class="more">
+              <summary>구현 · 문제 해결 <span class="chev">▾</span></summary>
+              <div class="sublabel">담당 역할 및 구현</div>
+              <ul>
+                <li>세로형 GUI와 기본 UART 수신이 구현된 프로젝트에 중간 투입돼 탐지 주파수 프로토콜 연동과 가로형 GUI 개편 담당</li>
+                <li>프로토콜 문서와 기존 코드를 분석해 Start/End Flag, Escape, CRC-16 프레임 구조를 파악하고 탐지 주파수 관련 패킷 파싱 기능 추가</li>
+                <li>추출한 주파수 정보를 UI 상태값으로 변환하고 기존 드론 기종·RSSI와 함께 표시</li>
+                <li>2.4인치 TFT의 가로 화면에 맞춰 정보 배치를 다시 설계하고 기존 Arduino·TFT_eSPI 코드와 호환되도록 구현</li>
+              </ul>
+              <div class="sublabel">문제 해결 및 검증</div>
+              <ul>
+                <li>패킷 파싱과 UI 상태 변환을 화면 렌더링에서 분리해 통신 처리와 표시 로직의 역할 구분</li>
+                <li>전원 인가 직후 초기화 순서와 대기 시점을 조정해 초기 화면·통신 상태의 안정성 개선</li>
+                <li>탐지 주파수·드론 기종·RSSI가 함께 정상 표시되고 통신 처리와 화면 출력이 동작하는 것을 확인</li>
+                <li>프로토콜 연동 및 가로형 GUI가 반영된 RF Scanner·Display 구성 3세트 납품</li>
+              </ul>
+            </details>
+            <div class="actions"><a class="btn primary" href="projects/drone-detector.html">Project Detail →</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="embedded">
+          <div class="cover">
+            <div class="badges"><span class="badge">AIoT</span><span class="badge">2 kg → 800 g</span></div>
+            <span class="title-script">Ssokdak.</span><span class="num">03</span>
+          </div>
+          <div class="body">
+            <h3>SSOKDAK (쏙닥)</h3>
+            <p class="tagline">애착인형 형태의 AIoT 장치에서 Raspberry Pi 기반 오디오·통신·오프라인 복구 기능을 구현한 프로젝트</p>
+            <dl class="facts"><dt>기간</dt><dd>2025.07.07 ~ 2025.08.18</dd><dt>인원</dt><dd>Embedded 2 / Backend 1 / Frontend 1 / AI 2 (총 6명)</dd></dl>
+            <div class="chips"><span class="chip">Raspberry Pi</span><span class="chip">Python</span><span class="chip">Linux</span><span class="chip">MQTT</span><span class="chip">Mosquitto</span><span class="chip">ALSA</span><span class="chip">Jetson Orin Nano</span></div>
+            <details class="more">
+              <summary>구현 · 문제 해결 <span class="chev">▾</span></summary>
+              <div class="sublabel">역할 및 업무 성과</div>
+              <ul>
+                <li>Embedded 담당으로 Raspberry Pi의 마이크·스피커 오디오 입출력과 MQTT/Mosquitto 통신 구조 구현</li>
+                <li>Jetson Orin Nano와 보조배터리의 무게로 인형 형태 유지가 어려워, 탑재부를 Raspberry Pi 기반 음성 입출력 장치로 바꾸고 Jetson 허브와 통신하도록 구성하는 데 참여해 약 2 kg에서 약 800 g으로 경량화</li>
+                <li>네트워크 단절 상황에서도 대화 데이터를 보존·복구할 수 있는 로컬 저장 및 재전송 흐름 구현</li>
+              </ul>
+              <div class="sublabel">문제해결 방법</div>
+              <ul>
+                <li>음량이 설정 기준을 넘은 뒤 녹음이 시작돼 발화 앞부분이 잘리는 문제를 확인하고, 이전 구간의 음성을 버퍼에 보관한 뒤 녹음 파일 앞에 붙이는 방식으로 보완</li>
+                <li>네트워크 단절 시 전송 실패 음성 파일과 대화 기록을 로컬에 보관하고, bash 스크립트·crontab으로 네트워크 상태를 주기적으로 확인해 재전송하도록 구성</li>
+                <li>전송 완료 파일에 .sent 접미사를 부여해 미전송 파일과 구분하고 재전송 대상의 중복 처리 방지</li>
+              </ul>
+            </details>
+            <div class="actions"><a class="btn primary" href="projects/ssokdak.html">Project Detail →</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="embedded">
+          <div class="cover">
+            <div class="badges"><span class="badge">EMBEDDED</span><span class="badge">LOW POWER</span></div>
+            <span class="title-script">LoRa Walkie-Talkie.</span><span class="num">04</span>
+          </div>
+          <div class="body">
+            <h3>LoRa 워키토키</h3>
+            <p class="tagline">ESP32와 SX1276 기반 LoRa 음성 워키토키의 저전력 동작·입력 처리·배터리 상태 표시 구현</p>
+            <dl class="facts"><dt>기간</dt><dd>2025.08 ~ 2025.10 (6주)</dd><dt>인원</dt><dd>SW 3 / AI 1 / HW 1 (총 5명)</dd></dl>
+            <div class="chips"><span class="chip">ESP32</span><span class="chip">ESP-IDF</span><span class="chip">C/C++</span><span class="chip">SX1276</span><span class="chip">LoRa</span><span class="chip">SPI</span><span class="chip">MAX17048</span><span class="chip">I2C</span><span class="chip">Light Sleep</span></div>
+            <details class="more">
+              <summary>구현 · 문제 해결 <span class="chev">▾</span></summary>
+              <div class="sublabel">역할 및 업무 성과</div>
+              <ul>
+                <li>SW 담당으로 ESP32 저전력 동작, PTT·Display 버튼 처리, 배터리 상태 표시 기능 구현</li>
+                <li>GPIO Interrupt와 Light Sleep을 적용해 대기 상태의 전력 소모를 줄이면서 사용자 입력과 수신 이벤트에 대응하는 구조 설계</li>
+                <li>시스템 동작: SX1276 CAD 채널 감지 → DIO 인터럽트로 ESP32 Wake-up → 음성 수신·처리 → CAD·Light Sleep 대기 복귀</li>
+                <li>SX1276 LoRa 모듈과 SPI로 통신하는 인터페이스를 구현해 모듈 레지스터 설정 및 음성 데이터 송수신을 제어</li>
+                <li>MAX17048을 I2C로 연동해 배터리 SoC를 측정하고 OLED에 표시</li>
+              </ul>
+              <div class="sublabel">문제해결 방법</div>
+              <ul>
+                <li>Deep Sleep 적용 시 음성 수신과 PTT 응답성이 저하될 수 있어 응답성과 저전력 요구를 비교해 Light Sleep을 선택</li>
+                <li>I2S 연결 후 통신이 실패한 문제를 데이터시트·핀맵으로 추적해 GPIO12(MTDI)의 부팅 시 상태와 Flash 전압 설정 간 관계 확인</li>
+                <li>GPIO12와 GND 사이에 저항을 연결해 리셋 시 Low 상태를 유지하도록 변경하고 통신 정상 동작 확인</li>
+                <li>ESP-IDF Kconfig로 핀 설정을 통일하고 Git 브랜치 전략·커밋 규칙을 정해 팀별 개발 코드 통합 시 설정 중복과 충돌 방지</li>
+              </ul>
+            </details>
+            <div class="actions"><a class="btn primary" href="projects/lora-walkie-talkie.html">Project Detail →</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="embedded">
+          <div class="cover">
+            <div class="badges"><span class="badge">EMBEDDED</span><span class="badge">GUI</span></div>
+            <span class="title-script">Platooning RC.</span><span class="num">05</span>
+          </div>
+          <div class="body">
+            <h3>RC Car 기반 군집 제어 시스템</h3>
+            <p class="tagline">마스터 RC Car를 슬레이브 차량 3대가 추종하도록 구성하고, Qt/C++ 제어 GUI와 전방 영상 확인 기능을 구현한 프로젝트</p>
+            <dl class="facts"><dt>기간</dt><dd>2025.05 ~ 2025.06 (4주)</dd><dt>인원</dt><dd>GUI 2 / Embedded 2 (총 4명)</dd></dl>
+            <div class="chips"><span class="chip">Qt</span><span class="chip">C++</span><span class="chip">Raspberry Pi 4</span><span class="chip">ESP32</span><span class="chip">ESP-NOW</span></div>
+            <details class="more">
+              <summary>구현 · 문제 해결 <span class="chev">▾</span></summary>
+              <div class="sublabel">역할 및 업무 성과</div>
+              <ul>
+                <li>GUI 담당으로 Qt/C++ 기반 마스터 RC Car 제어 화면과 전진·후진·좌·우 조작 인터페이스 구현</li>
+                <li>Raspberry Pi 전방 카메라 영상을 GUI에 연동해 차량 조작과 전방 상황 확인을 한 화면에서 수행하도록 구성</li>
+                <li>직진 군집 추종 테스트를 지원하고 시스템 동작 상태와 오차 발생 구간을 확인</li>
+              </ul>
+              <div class="sublabel">문제해결 방법</div>
+              <ul>
+                <li>단순 조작 버튼만으로는 주행 상태 확인이 어려워 제어 기능과 카메라 화면을 하나의 GUI에 통합해 테스트 편의성을 개선</li>
+                <li>회전 구간에서 슬레이브의 각도 오차가 누적되는 현상을 반복 테스트로 확인하고 통신 단절이 아닌 회전 정보 누적 문제로 원인 범위를 좁힘</li>
+              </ul>
+            </details>
+            <div class="actions"><a class="btn primary" href="projects/rc-car-platoon.html">Project Detail →</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="web">
+          <div class="cover">
+            <div class="badges"><span class="badge">WEB</span><span class="badge">실서비스 운영</span></div>
+            <span class="title-script">ClassConnect.</span><span class="num">06</span>
+          </div>
+          <div class="body">
+            <h3>ClassConnect</h3>
+            <p class="tagline">아주대학교 코딩 트레이너의 멘토링 예약·일지·증빙자료 관리를 지원한 실사용 웹 플랫폼</p>
+            <dl class="facts"><dt>기간</dt><dd>2024.05 ~ 2025.02 (10개월)</dd><dt>인원</dt><dd>Frontend 2 / Backend 2 (총 4명)</dd></dl>
+            <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Figma</span><span class="chip">Storybook</span><span class="chip">MSW</span><span class="chip">Sentry</span><span class="chip">Slack Webhook</span></div>
+            <details class="more">
+              <summary>구현 · 문제 해결 <span class="chev">▾</span></summary>
+              <div class="sublabel">담당 역할 및 구현</div>
+              <ul>
+                <li>Frontend 담당으로 멘토링 예약·취소, 클래스·내 정보 및 관리자용 클래스·유저·Q&amp;A 화면 구현</li>
+                <li>MSW 기반 Mock API와 Storybook을 구성해 백엔드 API 완성 전에도 화면과 상태별 UI를 독립적으로 개발·확인할 수 있는 환경 구축</li>
+                <li>실제 사용자 피드백을 반영해 Figma에서 예약 흐름을 재설계하고 두 학기에 걸쳐 서비스 운영·개선</li>
+              </ul>
+              <div class="sublabel">문제 해결 및 운영</div>
+              <ul>
+                <li>학생이 주로 하나의 클래스에 속하는 사용 패턴을 확인하고, 기존 클래스 선택·진입·멘토링 탭 이동 단계를 줄여 예약 접근성 개선</li>
+                <li>사용자 제보에 의존하던 오류 대응을 개선하기 위해 Sentry와 Slack Webhook을 연동해 오류 로그와 발생 맥락을 팀 채널에서 확인하도록 구성</li>
+                <li>오류를 Critical / Error / Warning으로 분류하고 운영 영향도에 따라 대응 우선순위 설정</li>
+                <li>2차 운영에서 백엔드 담당자의 가용 시간이 줄어들자 이슈를 작업 단위로 나누고 담당 가능 범위와 일정에 맞춰 배분해 서비스 유지</li>
+                <li>증빙자료의 PDF 변환 과정에서 이미지 용량으로 대기시간이 길어지는 문제를 줄이기 위해 이미지 저장 형식을 WebP로 변경</li>
+              </ul>
+            </details>
+            <div class="actions"><a class="btn primary" href="projects/classconnect.html">Project Detail →</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="web">
+          <div class="cover">
+            <div class="badges"><span class="badge">WEB</span><span class="badge award">캡스톤 인기상</span></div>
+            <span class="title-script">TravelMate.</span><span class="num">07</span>
+          </div>
+          <div class="body">
+            <h3>TravelMate</h3>
+            <p class="tagline">여러 사용자가 하나의 여행 게시글을 함께 수정하며 여행 정보를 최신화·공유하는 협업형 여행 정보 플랫폼</p>
+            <dl class="facts"><dt>기간</dt><dd>2023.09 ~ 2023.12 (4개월)</dd><dt>인원</dt><dd>Frontend 2 / Backend 2 (총 4명)</dd></dl>
+            <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">SWR</span><span class="chip">Figma</span><span class="chip">Storybook</span><span class="chip">MSW</span><span class="chip">Google Maps API</span></div>
+            <details class="more">
+              <summary>구현 · 문제 해결 <span class="chev">▾</span></summary>
+              <div class="sublabel">역할 및 업무 성과</div>
+              <ul>
+                <li>Frontend 담당으로 여행 게시글 협업 기능을 포함한 주요 화면 개발과 Figma 기반 UI/UX 설계 수행</li>
+                <li>Storybook과 MSW를 직접 구성해 BackEnd API 완성 전에도 화면과 상태별 UI를 독립적으로 개발할 수 있는 환경 구축</li>
+                <li>Next.js Server Component와 Image priority를 활용해 초기 렌더링 경로와 주요 이미지 로딩 우선순위를 개선</li>
+              </ul>
+              <div class="sublabel">문제해결 방법</div>
+              <ul>
+                <li>BackEnd 개발 일정에 따라 Frontend 작업이 대기하는 문제를 해결하기 위해 MSW로 API 응답을 모사하고 Storybook에서 컴포넌트를 독립 검증</li>
+                <li>이미지와 콘텐츠가 많은 첫 화면의 체감 로딩 문제를 줄이기 위해 서버 렌더링 범위와 중요 리소스 우선순위를 조정</li>
+                <li>여행 이미지에 WebP 형식을 적용하고 CRUD 작업에 로딩 스피너·로딩 페이지를 제공해 전송 용량과 처리 대기 상태 개선</li>
+                <li>사용 시각에 따른 자동 Dark Mode와 수동 변경 옵션을 구현하고, Figma의 색상·컴포넌트 기준으로 화면 일관성 유지</li>
+                <li>캡스톤 디자인 프로젝트 인기상 수상</li>
+              </ul>
+            </details>
+            <div class="actions"><a class="btn primary" href="projects/travelmate.html">Project Detail →</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="web">
+          <div class="cover">
+            <div class="badges"><span class="badge">WEB</span><span class="badge">팀장</span><span class="badge award">장려상</span></div>
+            <span class="title-script">Cisco Challenge.</span><span class="num">08</span>
+          </div>
+          <div class="body">
+            <h3>CISCO Innovation Challenge</h3>
+            <p class="tagline">AI·IoT로 무단 투기 쓰레기를 탐지하고 봉사자를 연결하는 친환경 스마트 플랫폼</p>
+            <dl class="facts"><dt>기간</dt><dd>2025.02 ~ 2025.04 (3개월)</dd><dt>인원</dt><dd>Splunk 1 / Frontend 2 / Embedded 2 / AI 1 (총 6명)</dd></dl>
+            <div class="chips"><span class="chip">Vue 3</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span><span class="chip">Figma</span><span class="chip">REST API</span><span class="chip">Webex API</span></div>
+            <details class="more">
+              <summary>구현 · 성과 <span class="chev">▾</span></summary>
+              <div class="sublabel">역할 : Frontend / 팀장</div>
+              <ul>
+                <li>Vue 기반 지도·탐지 현황·봉사자 매칭·활동 내역 등 주요 Web GUI 구현</li>
+                <li>Figma UI 설계 및 REST API 연동</li>
+                <li>팀원 역할 분배·일정 관리, Webex 알림 전송 데모 구현</li>
+                <li>성과: 2025 CISCO Innovation Challenge 장려상</li>
+              </ul>
+            </details>
+            <div class="actions"><a class="btn primary" href="projects/cisco-challenge.html">Project Detail →</a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="block" id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Technical Skills</div>
+        <h2>Skills</h2>
+        <p>프로젝트에서 직접 사용한 기술입니다.</p>
+      </div>
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h3>Embedded / MCU</h3>
+          <p>펌웨어와 RTOS 기반 Task 설계</p>
+          <div class="chips"><span class="chip">STM32</span><span class="chip">ESP32</span><span class="chip">ESP32-S3</span><span class="chip">Raspberry Pi</span><span class="chip">FreeRTOS</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Communication / Interface</h3>
+          <p>센서·장치 간 통신과 프로토콜 처리</p>
+          <div class="chips"><span class="chip">UART</span><span class="chip">DMA</span><span class="chip">HS-CAN</span><span class="chip">I2C</span><span class="chip">ESP-NOW</span><span class="chip">LoRa</span><span class="chip">MQTT</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Language / GUI</h3>
+          <p>장치 GUI와 검증 도구 개발</p>
+          <div class="chips"><span class="chip">C</span><span class="chip">C++</span><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">Qt</span><span class="chip">EEZ Studio</span></div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Web / Collaboration</h3>
+          <p>웹 서비스 개발·운영과 협업</p>
+          <div class="chips"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Vue 3</span><span class="chip">Vite</span><span class="chip">Figma</span><span class="chip">Storybook</span><span class="chip">MSW</span><span class="chip">Sentry</span><span class="chip">GitHub</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awards & Certifications -->
+  <section class="block" id="awards">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Activities · Awards · Certifications</div>
+        <h2>Activities &amp; Certifications</h2>
+      </div>
+      <div class="two-col">
+        <div class="list-card reveal">
+          <h3>🎒 Activities &amp; Awards</h3>
+          <div class="row"><span>삼성청년 SW·AI 아카데미 (SSAFY)<small>Embedded·IoT·Web 프로젝트 수행</small></span><span>교육</span></div>
+          <div class="row"><span>2025 CISCO Innovation Challenge<small>Web GUI 개발</small></span><span>장려상</span></div>
+          <div class="row"><span>TravelMate 캡스톤 디자인<small>아주대학교</small></span><span>인기상</span></div>
+        </div>
+        <div class="list-card reveal">
+          <h3>🏅 Certifications</h3>
+          <div class="row"><span>정보처리기사<small>한국산업인력공단</small></span><span>2025.09.12</span></div>
+          <div class="row"><span>ADsP<small>한국데이터산업진흥원</small></span><span>2025.09.05</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="block contact" id="contact">
+    <div class="container reveal">
+      <div class="eyebrow">Contact</div>
+      <h2>Let's <span>talk</span>.</h2>
+      <p style="color:var(--muted-fg);margin:0">임베디드·소프트웨어 개발에 관한 이야기라면 언제든 연락 주세요.</p>
+      <a class="mail" href="mailto:pwsusc10@gmail.com">pwsusc10@gmail.com</a>
+      <div class="actions">
+        <a class="btn primary" href="mailto:pwsusc10@gmail.com">메일 보내기</a>
+        <a class="btn" href="https://github.com/pwsusc10" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn" href="https://app.notion.com/p/3dbbf6543057808ba4a4e11f4c24a005" target="_blank" rel="noopener">이력서 보러가기 ↗</a>
+        <a class="btn" href="/">Blog ↗</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="who">
+      <b>홍성표</b> · Embedded / Software Developer<br>
+      Copyright © <span id="year">2026</span> Hong Sungpyo. All rights reserved.
+    </div>
+    <div class="links">
+      <a href="mailto:pwsusc10@gmail.com">Email</a>
+      <a href="https://github.com/pwsusc10" target="_blank" rel="noopener">GitHub</a>
+      <a href="/">Blog</a>
+      <a href="#top">Top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  document.getElementById("theme").addEventListener("click", function () {
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem("theme", next);
+  });
+
+  var filters = document.querySelectorAll(".filter");
+  filters.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var f = btn.dataset.filter;
+      filters.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+      document.querySelectorAll(".project").forEach(function (p) {
+        p.hidden = f !== "all" && p.dataset.cat !== f;
+      });
+    });
+  });
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+</script>
+</body>
+</html>
