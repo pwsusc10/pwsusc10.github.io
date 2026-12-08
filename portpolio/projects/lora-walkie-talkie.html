@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LoRa 워키토키 | 홍성표 Portfolio</title>
-<meta name="description" content="ESP32와 SX1276 기반 LoRa 음성 워키토키에서 저전력 동작, 인터럽트 기반 입력 처리, 배터리 상태 표시를 구현하고 SX1276 LoRa 모듈과 SPI 통신을 구현한 Embedded 프로젝트">
+<meta name="description" content="ESP32 기반 LoRa 음성 워키토키에서 저전력 동작, 인터럽트 기반 입력 처리, 배터리 상태 표시를 구현한 Embedded 프로젝트">
 <meta property="og:title" content="LoRa 워키토키 | 홍성표 Portfolio">
-<meta property="og:description" content="ESP32와 SX1276 기반 LoRa 음성 워키토키에서 저전력 동작, 인터럽트 기반 입력 처리, 배터리 상태 표시를 구현하고 SX1276 LoRa 모듈과 SPI 통신을 구현한 Embedded 프로젝트">
+<meta property="og:description" content="ESP32 기반 LoRa 음성 워키토키에서 저전력 동작, 인터럽트 기반 입력 처리, 배터리 상태 표시를 구현한 Embedded 프로젝트">
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,17 +53,17 @@
       <a class="back" href="../#projects">← 프로젝트 목록으로</a>
       <div class="cover reveal">
         <div class="badges"><span class="badge">EMBEDDED</span><span class="badge">LOW POWER</span></div>
-        <span class="title-script">LoRa Walkie-Talkie.</span><span class="num">04</span>
+        <span class="title-script">LoRa Walkie-Talkie.</span><span class="num">03</span>
       </div>
       <div class="reveal">
-        <div class="eyebrow">Project 04</div>
+        <div class="eyebrow">Project 03</div>
         <h1>LoRa 워키토키</h1>
-        <p class="tagline">ESP32와 SX1276 기반 LoRa 음성 워키토키에서 저전력 동작, 인터럽트 기반 입력 처리, 배터리 상태 표시를 구현하고 SX1276 LoRa 모듈과 SPI 통신을 구현한 Embedded 프로젝트</p>
+        <p class="tagline">ESP32 기반 LoRa 음성 워키토키에서 저전력 동작, 인터럽트 기반 입력 처리, 배터리 상태 표시를 구현한 Embedded 프로젝트</p>
       </div>
       <div class="meta-cards reveal">
         <div class="status"><div class="label">PERIOD</div><div class="value">2025.08 ~ 2025.10 (6주)</div></div>
         <div class="status"><div class="label">TEAM</div><div class="value">SW 3명 / AI 1명 / HW 1명 (총 5명)</div></div>
-        <div class="status"><div class="label">STACK</div><div class="chips"><span class="chip">ESP32</span><span class="chip">ESP-IDF</span><span class="chip">C/C++</span><span class="chip">SX1276</span><span class="chip">LoRa</span><span class="chip">SPI</span><span class="chip">MAX17048</span><span class="chip">I2C</span><span class="chip">GPIO Interrupt</span><span class="chip">Light Sleep</span></div></div>
+        <div class="status"><div class="label">STACK</div><div class="chips"><span class="chip">ESP32</span><span class="chip">ESP-IDF</span><span class="chip">C/C++</span><span class="chip">MAX17048</span><span class="chip">I2C</span><span class="chip">GPIO Interrupt</span><span class="chip">Light Sleep</span></div></div>
       </div>
       
     </div>
@@ -84,7 +84,7 @@
         <div class="eyebrow"><b>02</b>Architecture</div>
         <h2>시스템 구성</h2>
       </div>
-      <div class="reveal"><figure class="arch-figure"><a href="arch/lora-walkie-talkie.svg" target="_blank" rel="noopener"><img src="arch/lora-walkie-talkie.svg" alt="LoRa 워키토키 시스템 구성도" loading="lazy"></a></figure><div class="kv-grid"><div class="kv"><b>Controller</b>ESP32</div><div class="kv"><b>RF</b>SX1276 LoRa Transceiver, 900 MHz 대역 / SF7 / BW 125 kHz / CRC 사용</div><div class="kv"><b>Power / UI</b>MAX17048 배터리 게이지, OLED, PTT·Display 버튼</div><div class="kv"><b>Interface</b>ESP32 ↔ SX1276 간 SPI 통신으로 레지스터 설정 및 음성 데이터 송수신 제어</div><div class="kv"><b>동작</b>버튼 또는 음성 수신 이벤트로 Wake-up → 음성 송수신 → 배터리 상태 표시</div></div></div>
+      <div class="reveal"><figure class="arch-figure"><a href="arch/lora-walkie-talkie.svg" target="_blank" rel="noopener"><img src="arch/lora-walkie-talkie.svg" alt="LoRa 워키토키 시스템 구성도" loading="lazy"></a></figure><div class="kv-grid"><div class="kv"><b>Controller</b>ESP32</div><div class="kv"><b>Power / UI</b>MAX17048 배터리 게이지, OLED, PTT·Display 버튼</div><div class="kv"><b>담당 범위</b>ESP32 저전력 동작 · 입력 처리 · 배터리 표시 (RF 모듈 연동은 팀원 담당)</div><div class="kv"><b>동작</b>버튼 또는 음성 수신 이벤트로 Wake-up → 음성 송수신 → 배터리 상태 표시</div></div></div>
     </div>
   </section>
   <section class="doc-section" id="role">
@@ -93,7 +93,7 @@
         <div class="eyebrow"><b>03</b>My Role</div>
         <h2>담당한 부분</h2>
       </div>
-      <div class="reveal"><ul class="role-grid"><li>ESP-IDF 기반 ESP32 저전력 동작 구조 구현</li><li>Light Sleep 적용 및 GPIO Interrupt 기반 PTT·Display 버튼 Wake-up 처리</li><li>LoRa 수신 이벤트를 기준으로 장치를 Wake-up시키는 흐름 구성</li><li>MAX17048 I2C 연동을 통한 배터리 SoC 측정</li><li>OLED에 배터리 상태 표시</li><li>SX1276 LoRa 모듈과의 SPI 통신 인터페이스 구현</li></ul></div>
+      <div class="reveal"><ul class="role-grid"><li>ESP-IDF 기반 ESP32 저전력 동작 구조 구현</li><li>Light Sleep 적용 및 GPIO Interrupt 기반 PTT·Display 버튼 Wake-up 처리</li><li>LoRa 수신 이벤트를 기준으로 장치를 Wake-up시키는 흐름 구성</li><li>MAX17048 I2C 연동을 통한 배터리 SoC 측정</li><li>OLED에 배터리 상태 표시</li></ul></div>
     </div>
   </section>
   <section class="doc-section" id="implementation">
@@ -102,7 +102,7 @@
         <div class="eyebrow"><b>04</b>Implementation</div>
         <h2>핵심 구현</h2>
       </div>
-      <div class="reveal"><div class="impl"><div class="impl-card"><h3>Light Sleep 기반 저전력 동작</h3><ul><li>일반 대기 상태에서 불필요한 동작을 줄이기 위해 ESP32를 Light Sleep 상태로 전환</li><li>PTT, Display 버튼, 음성 수신 이벤트를 Wake-up 조건으로 사용해 필요한 순간에만 활성 상태로 복귀</li></ul></div><div class="impl-card"><h3>배터리 상태 측정 및 표시</h3><ul><li>MAX17048을 I2C로 연동해 배터리 SoC를 읽고 OLED에 표시</li><li>사용자가 별도 측정 장비 없이 단말기의 잔량을 확인할 수 있도록 UI와 전원 관리 기능을 연결</li></ul></div><div class="impl-card"><h3>SX1276 SPI 통신 구현</h3><ul><li>SX1276 LoRa 모듈은 주파수·대역폭·SF 등 동작 파라미터와 송수신 데이터를 모두 내부 레지스터 읽기/쓰기로 제어하는 구조라, ESP32와 SPI 인터페이스로 연동</li><li>ESP-IDF의 SPI 마스터 드라이버를 적용해 모듈 초기화와 음성 패킷 송수신을 구현</li></ul></div></div></div>
+      <div class="reveal"><div class="impl"><div class="impl-card"><h3>Light Sleep 기반 저전력 동작</h3><ul><li>일반 대기 상태에서 불필요한 동작을 줄이기 위해 ESP32를 Light Sleep 상태로 전환</li><li>PTT, Display 버튼, 음성 수신 이벤트를 Wake-up 조건으로 사용해 필요한 순간에만 활성 상태로 복귀</li></ul></div><div class="impl-card"><h3>배터리 상태 측정 및 표시</h3><ul><li>MAX17048을 I2C로 연동해 배터리 SoC를 읽고 OLED에 표시</li><li>사용자가 별도 측정 장비 없이 단말기의 잔량을 확인할 수 있도록 UI와 전원 관리 기능을 연결</li></ul></div></div></div>
     </div>
   </section>
   <section class="doc-section" id="troubleshooting">
@@ -120,7 +120,7 @@
         <div class="eyebrow"><b>06</b>Results</div>
         <h2>성과</h2>
       </div>
-      <div class="reveal"><div class="results"><div class="result-card">SW 담당으로 ESP32 저전력 동작, GPIO Interrupt 기반 PTT·Display 버튼 처리, MAX17048 배터리 SoC 측정 및 OLED 표시 기능 구현</div><div class="result-card">Light Sleep과 이벤트 기반 Wake-up 구조를 적용해 대기 전력 절감과 사용자 입력·수신 응답성을 함께 고려한 동작 흐름 설계</div><div class="result-card">SX1276 LoRa 모듈과 SPI로 통신하는 인터페이스를 구현해 모듈 레지스터 설정 및 음성 데이터 송수신을 제어</div></div></div>
+      <div class="reveal"><div class="results"><div class="result-card">SW 담당으로 ESP32 저전력 동작, GPIO Interrupt 기반 PTT·Display 버튼 처리, MAX17048 배터리 SoC 측정 및 OLED 표시 기능 구현</div><div class="result-card">Light Sleep과 이벤트 기반 Wake-up 구조를 적용해 대기 전력 절감과 사용자 입력·수신 응답성을 함께 고려한 동작 흐름 설계</div></div></div>
     </div>
   </section>
   <section class="doc-section" id="stack">
@@ -129,7 +129,7 @@
         <div class="eyebrow"><b>07</b>Tech Stack</div>
         <h2>기술 스택</h2>
       </div>
-      <div class="reveal"><div class="stack-table"><div class="stack-row"><b>Embedded</b><div class="chips"><span class="chip">ESP32</span><span class="chip">ESP-IDF</span><span class="chip">C/C++</span></div></div><div class="stack-row"><b>RF</b><div class="chips"><span class="chip">LoRa</span><span class="chip">SX1276</span><span class="chip">SPI</span><span class="chip">900 MHz</span><span class="chip">SF7</span><span class="chip">BW125</span></div></div><div class="stack-row"><b>Power</b><div class="chips"><span class="chip">Light Sleep</span><span class="chip">GPIO Interrupt</span><span class="chip">MAX17048</span><span class="chip">I2C</span><span class="chip">Battery Management</span></div></div><div class="stack-row"><b>UI</b><div class="chips"><span class="chip">OLED</span><span class="chip">PTT / Display Button</span></div></div></div></div>
+      <div class="reveal"><div class="stack-table"><div class="stack-row"><b>Embedded</b><div class="chips"><span class="chip">ESP32</span><span class="chip">ESP-IDF</span><span class="chip">C/C++</span></div></div><div class="stack-row"><b>Power</b><div class="chips"><span class="chip">Light Sleep</span><span class="chip">GPIO Interrupt</span><span class="chip">MAX17048</span><span class="chip">I2C</span><span class="chip">Battery Management</span></div></div><div class="stack-row"><b>UI</b><div class="chips"><span class="chip">OLED</span><span class="chip">PTT / Display Button</span></div></div></div></div>
     </div>
   </section>
   <section class="doc-section" id="learnings">
@@ -142,7 +142,7 @@
     </div>
   </section>
   <div class="container">
-    <nav class="pager" aria-label="다른 프로젝트"><a class="prev" href="ssokdak.html"><small>← PREV</small><b>SSOKDAK(쏙닥)</b></a><a class="next" href="rc-car-platoon.html"><small>NEXT →</small><b>RC Car 기반 군집 제어 시스템</b></a></nav>
+    <nav class="pager" aria-label="다른 프로젝트"><a class="prev" href="drone-detector.html"><small>← PREV</small><b>휴대용 드론 탐지기 개발</b></a><a class="next" href="classconnect.html"><small>NEXT →</small><b>ClassConnect</b></a></nav>
   </div>
 </main>
 

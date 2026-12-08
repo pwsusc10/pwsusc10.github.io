@@ -126,7 +126,7 @@ section.block { padding: 72px 0; border-top: 1px solid var(--border); }
   background: var(--card); overflow: hidden; transition: transform .2s, box-shadow .2s;
 }
 .project:hover { transform: translateY(-3px); box-shadow: 0 14px 36px -18px rgba(0, 0, 0, .35); }
-.project[hidden] { display: none; }
+.project[hidden], .project.off { display: none; }
 .cover {
   position: relative; height: 128px; padding: 18px 20px; display: flex; align-items: flex-end; justify-content: space-between;
   background:
