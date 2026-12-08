@@ -352,3 +352,53 @@ nav.links a.active { color: var(--fg); }
   .impl-card:hover, .trouble-card:hover, .result-card:hover, .arch-figure:hover, .pager a:hover { transform: none; }
   .row:hover { padding-left: 0; }
 }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 820px) {
+  .container { padding: 0 18px; }
+  header.top .container { height: 56px; }
+
+  /* hero: small round photo beside the name instead of a tall portrait */
+  .hero { padding: 36px 0 40px; }
+  .hero-grid { grid-template-columns: 1fr 84px; gap: 16px; align-items: start; }
+  .photo { order: 0; width: 84px; height: 84px; aspect-ratio: 1 / 1; border-radius: 50%; object-position: 50% 18%; }
+  .hero h1 { margin-top: 12px; font-size: 2rem; }
+  .hero h1 .name { font-size: 1.2em; }
+  .hero .sub { font-size: .98rem; }
+  .meta-row { gap: 6px 16px; font-size: .84rem; }
+  .status-grid { margin-top: 28px; gap: 10px; }
+
+  section.block { padding: 48px 0; }
+  .section-head { margin-bottom: 22px; }
+  .contact { padding: 64px 0; }
+  .entry { padding: 20px 0; }
+  .profile-list li, .status, .skill-group, .list-card { padding: 16px; }
+  .cover { height: 112px; padding: 14px 16px; }
+  .cover .num { font-size: 2.6rem; }
+  .cover .title-script { font-size: 1.15rem; }
+  .badges { top: 12px; left: 16px; }
+  .project .body { padding: 16px; }
+  .row { flex-direction: column; gap: 2px; }
+  .row span:last-child { white-space: normal; font-size: .82rem; }
+
+  /* project detail */
+  .detail-hero { padding: 28px 0 36px; }
+  .detail-hero .cover { height: 132px; margin: 18px 0 24px; }
+  .detail-hero .tagline { font-size: 1rem; }
+  .doc-section { padding: 40px 0; }
+  .impl-card { padding: 18px; }
+  .trouble-card header, .trouble-card .steps { padding-left: 16px; padding-right: 16px; }
+  .role-grid li { padding: 14px 14px 14px 46px; }
+  .role-grid li::before { left: 14px; top: 14px; }
+  .kv-grid { grid-template-columns: 1fr; }
+  .pager { padding: 40px 0 56px; }
+
+  /* diagrams: keep them readable and let the reader swipe sideways */
+  .arch-figure a { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .arch-figure img { width: 820px; height: auto; max-width: none; }
+  .arch-figure::after {
+    content: "← 좌우로 밀어서 보기 · 탭하면 크게 보기"; display: block; padding: 8px 12px;
+    font-size: .75rem; color: #737373; border-top: 1px solid #e5e5e5; background: #fafafa;
+  }
+  .arch-figure:hover { transform: none; }
+}
