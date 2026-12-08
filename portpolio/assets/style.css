@@ -402,3 +402,43 @@ nav.links a.active { color: var(--fg); }
   }
   .arch-figure:hover { transform: none; }
 }
+
+/* ---------- Print / PDF ---------- */
+button.btn { font-family: inherit; font-weight: 600; cursor: pointer; background: transparent; color: inherit; }
+@page { size: A4; margin: 14mm 13mm; }
+@media print {
+  :root, [data-theme="dark"] {
+    --bg: #fff; --fg: #0a0a0a; --card: #fff; --muted: #f5f5f5; --muted-fg: #555; --border: #d4d4d4; --chip: #f5f5f5; --accent-good: #16a34a;
+  }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html { font-size: 13px; scroll-behavior: auto; }
+  body { background: #fff; }
+  header.top, .scroll-progress, .skip-link, .filters, .project .actions, .contact .actions, .back, .pager, details.more summary .chev,
+  .arch-figure::after { display: none !important; }
+  .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .container { max-width: none !important; padding: 0 !important; }
+  section.block:not(.contact) > .container, .doc-section > .container { display: block !important; }
+  .section-head { position: static !important; margin-bottom: 14px !important; }
+  .hero { padding: 0 0 20px; }
+  .hero-grid { grid-template-columns: 1fr 110px !important; gap: 20px; align-items: start; }
+  .photo { width: 110px !important; height: 110px !important; border-radius: 50%; object-position: 50% 18%; }
+  section.block, .doc-section { padding: 20px 0; }
+  .contact { padding: 24px 0; }
+  .projects { grid-template-columns: 1fr 1fr !important; }
+  .status-grid, .two-col, .skills { grid-template-columns: 1fr 1fr !important; }
+  .project, .entry, .profile-list li, .status, .skill-group, .list-card, .kv, .role-grid li, .impl-card, .trouble-card,
+  .result-card, .arch-figure, .step { break-inside: avoid; }
+  h2, h3, .eyebrow, .section-head { break-after: avoid; page-break-after: avoid; }
+  .section-head { break-inside: avoid; page-break-inside: avoid; }
+  #projects, #skills { break-before: page; }
+  #contact, footer { display: none !important; }
+  .doc-section:has(.stack-table) { break-inside: avoid; }
+  .project { display: block; }
+  .project:hover, .arch-figure:hover { transform: none; box-shadow: none; }
+  .arch-figure a { overflow: visible !important; }
+  .arch-figure img { width: 100% !important; max-width: 100% !important; }
+  .detail-hero { padding: 0 0 16px; }
+  .detail-hero .cover { height: 110px; margin: 0 0 16px; }
+  a { text-decoration: none; }
+  footer { padding: 16px 0 0; }
+}

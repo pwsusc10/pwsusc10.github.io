@@ -8,6 +8,23 @@
     localStorage.setItem("theme", next);
   });
 
+  // PDF download: print the page with every section revealed and every card expanded
+  var opened = [];
+  function preparePrint() {
+    document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+    opened = [];
+    document.querySelectorAll("details.more:not([open])").forEach(function (d) { d.open = true; opened.push(d); });
+  }
+  function restorePrint() {
+    opened.forEach(function (d) { d.open = false; });
+    opened = [];
+  }
+  addEventListener("beforeprint", preparePrint);
+  addEventListener("afterprint", restorePrint);
+  document.querySelectorAll("[data-print]").forEach(function (btn) {
+    btn.addEventListener("click", function () { preparePrint(); window.print(); });
+  });
+
   // Project filter (main page only)
   var filters = document.querySelectorAll(".filter");
   filters.forEach(function (btn) {
