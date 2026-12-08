@@ -1,200 +1,100 @@
-<div align="center">
-  <br>
+# 작은 걸음
 
-  <a href="https://github.com/jeffreytse/jekyll-theme-yat">
-    <img alt="jekyll-theme-yat →~ jekyll" src="https://user-images.githubusercontent.com/9413601/106478481-346fdf00-64e4-11eb-9385-1ab5329c3234.png" width="600">
-  </a>
+> 잊지 않기 위한 발버둥 — 공부한 내용을 기록하는 개인 블로그와 포트폴리오
 
-  <h1>JEKYLL YAT THEME</h1>
+- 블로그: <https://pwsusc10.github.io>
+- 포트폴리오: <https://pwsusc10.github.io/portpolio/>
 
-</div>
+## 구성
 
-<h4 align="center">
-  <a href="https://jekyllrb.com/" target="_blank"><code>Jekyll</code></a> theme for elegant writers.
-</h4>
+이 저장소는 두 부분으로 되어 있습니다.
 
-<p align="center">
-  <a href="https://jeffreytse.github.io/jekyll-theme-yat">
-    <img src="https://github.com/jeffreytse/jekyll-theme-yat/workflows/Github%20Pages/badge.svg"
-      alt="Github Pages" />
-  </a>
+| 경로 | 내용 | 빌드 |
+| --- | --- | --- |
+| `/` | Jekyll 기반 TIL 블로그 | Jekyll (YAT 테마) |
+| `/portpolio/` | 프로젝트 포트폴리오 | 정적 HTML/CSS/JS (Jekyll이 그대로 복사) |
 
-  <a href="https://badge.fury.io/rb/jekyll-theme-yat">
-    <img src="https://badge.fury.io/rb/jekyll-theme-yat.svg"
-      alt="Gem Version" />
-  </a>
+### 블로그
 
-  <a href="https://opensource.org/licenses/MIT">
-    <img src="https://img.shields.io/badge/License-MIT-brightgreen.svg"
-      alt="License: MIT" />
-  </a>
+공부하면서 정리한 내용을 글로 남깁니다. 글은 `_posts/`에 `YYYY-MM-DD-제목.md` 형식으로 작성합니다.
 
-  <a href="https://liberapay.com/jeffreytse">
-    <img src="https://img.shields.io/liberapay/goal/jeffreytse.svg?logo=liberapay"
-      alt="Donate (Liberapay)" />
-  </a>
+| 주제 | 글 |
+| --- | --- |
+| Git | git 정리 |
+| 자료구조·알고리즘 | 이진 탐색, 자료구조, 리스트(1–5), Stack(배열·리스트·계산기), 알고리즘 |
+| Node.js | Node 소개, NPM·NVM, Express.js, 렌더링, Node 실수 정리, Socket 실수 정리 |
+| 네트워크·웹 | HTTP(1–3), RESTful API |
 
-  <a href="https://patreon.com/jeffreytse">
-    <img src="https://img.shields.io/badge/support-patreon-F96854.svg?style=flat-square"
-      alt="Donate (Patreon)" />
-  </a>
-
-  <a href="https://ko-fi.com/jeffreytse">
-  <img height="20" src="https://www.ko-fi.com/img/githubbutton_sm.svg"
-  alt="Donate (Ko-fi)" />
-  </a>
-</p>
-
-<div align="center">
-  <sub>Built with ❤︎ by
-  <a href="https://jeffreytse.net">jeffreytse</a> and
-  <a href="https://github.com/jeffreytse/jekyll-theme-yat/graphs/contributors">contributors </a>
-  </sub>
-</div>
-
-<br>
-
-Hey, nice to meet you, you found this [Jekyll][jekyll] theme. Here the
-_YAT (Yet Another Theme)_ is a modern responsive theme. It's quite
-clear, clean and neat for writers and posts. **If you are an elegant
-writer and focus on content, don't miss it.**
-
-<p align="center">
-Like this elegant theme? You can give it a star or sponsor me!<br>
-I will respect your crucial support and say THANK YOU!
-</p>
-
-<p align="center">
-
-  <img src="https://user-images.githubusercontent.com/9413601/91842897-6a840b00-ec87-11ea-95ca-52abcc1ac063.png" alt="demo-screenshot" width="100%"/>
-
-</p>
-
-<h4 align="center">BANNER</h4>
-
-<p align="center">
-
-  <img src="https://user-images.githubusercontent.com/9413601/123897812-ae729a00-d996-11eb-96b8-b76ba926f555.gif" alt="demo-screenshot" width="100%"/>
-
-</p>
-
-## Features
-
-- Support beautiful **Night Mode**.
-- Modern responsive web design.
-- Full layouts `home`, `post`, `tags`, `archive` and `about`.
-- Uses font awesome 5 for icons.
-- Beautiful page banner with image and video.
-- Beautiful Syntax Highlight using [highlight.js][highlight-js].
-- RSS support using [Jekyll Feed][jekyll-feed] gem.
-- Optimized for search engines using [Jekyll Seo Tag][jekyll-seo-tag] gem.
-- Sitemap support using [Jekyll Sitemap][jekyll-sitemap] gem.
-- Complex and flexible table support using [Jekyll Spaceship][jekyll-spaceship] gem.
-- MathJAX and LaTeX optional support using [Jekyll Spaceship][jekyll-spaceship] gem.
-- Media (Youtube, Spotify, etc.) support using [Jekyll Spaceship][jekyll-spaceship] gem.
-- Diagram (PlantUML, Mermaid) support using [Jekyll Spaceship][jekyll-spaceship] gem.
-- Google Translation support.
-- New post tag support.
-
-Also, visit the [Live Demo][yat-live-demo] site for the theme.
-
-## Installation
-
-There are three ways to install:
-
-- As a [gem-based theme](https://jekyllrb.com/docs/themes/#understanding-gem-based-themes).
-- As a [remote theme](https://blog.github.com/2017-11-29-use-any-theme-with-github-pages/) (GitHub Pages compatible).
-- Forking/directly copying all of the theme files into your project.
-
-### Gem-based Theme Method
-
-Add this line to your Jekyll site's `Gemfile`:
-
-```ruby
-gem "jekyll-theme-yat"
-```
-
-And add this line to your Jekyll site's `_config.yml`:
+글 머리말(front matter) 예시:
 
 ```yaml
-theme: jekyll-theme-yat
+---
+layout: post
+title: 글 제목
+subtitle: 부제목 (선택)
+categories: TIL
+tags: [태그]
+---
 ```
 
-And then execute:
+댓글은 [utterances](https://utteranc.es/)로 이 저장소의 GitHub Issues에 저장됩니다.
+
+### 포트폴리오
+
+Embedded / Software 개발 프로젝트를 정리한 페이지입니다. 메인(`portpolio/index.html`)에서 각 프로젝트 상세 페이지로 이동합니다.
+
+| 프로젝트 | 상세 페이지 |
+| --- | --- |
+| 휴대용 드론 탐지기 개발 | `projects/drone-detector.html` |
+| 유독가스 탐지 센서 개발 | `projects/toxic-gas.html` |
+| LoRa 워키토키 | `projects/lora-walkie-talkie.html` |
+| RC Car 기반 군집 제어 시스템 | `projects/rc-car-platoon.html` |
+| CISCO Innovation Challenge | `projects/cisco-challenge.html` |
+| SSOKDAK(쏙닥) | `projects/ssokdak.html` |
+| ClassConnect | `projects/classconnect.html` |
+| TravelMate | `projects/travelmate.html` |
+
+프로젝트별 아키텍처 다이어그램은 `projects/arch/*.svg`에, 공통 스타일과 스크립트는 `assets/style.css`, `assets/site.js`에 있습니다.
+
+## 디렉터리 구조
+
+```text
+.
+├── _config.yml          # 사이트 설정 (제목, URL, 댓글, 플러그인)
+├── _data/               # 테마 기본값, 번역 언어 목록
+├── _includes/           # 테마 부분 템플릿 (헤더, 푸터, 사이드바, 확장 기능)
+├── _layouts/            # 페이지 레이아웃 (home, post, about, archives …)
+├── _posts/              # 블로그 글
+├── _sass/               # 테마 스타일
+├── assets/              # 블로그 CSS, JS, 이미지
+├── portpolio/           # 포트폴리오 (정적 페이지)
+│   ├── index.html
+│   ├── profile.jpg
+│   ├── assets/          # style.css, site.js
+│   └── projects/        # 프로젝트 상세 페이지, arch/ 다이어그램
+├── index.html           # 블로그 홈
+├── about.html           # 소개
+├── archives.html        # 연도별 글 목록
+├── categories.html      # 카테고리별 글 목록
+├── tags.html            # 태그별 글 목록
+└── 404.html
+```
+
+## 로컬 실행
+
+Ruby와 Bundler가 필요합니다.
 
 ```bash
-$ bundle
+bundle install
+bundle exec jekyll serve
 ```
 
-Or install it yourself as:
+브라우저에서 <http://localhost:4000>(블로그)과 <http://localhost:4000/portpolio/>(포트폴리오)를 열어 확인합니다. `_config.yml`을 바꾼 경우에는 서버를 다시 시작해야 반영됩니다.
 
-```bash
-$ gem install jekyll-theme-yat
-```
+## 배포
 
-### Remote Theme Method with GitHub Pages
+`main` 브랜치에 push하면 GitHub Pages가 사이트를 빌드해 배포합니다.
 
-Remote themes are similar to Gem-based themes, but do not require `Gemfile` changes or whitelisting making them ideal for sites hosted with GitHub Pages.
+## 크레딧
 
-To install:
-
-Add this line to your Jekyll site's `Gemfile`:
-
-```ruby
-gem "github-pages", group: :jekyll_plugins
-```
-
-And add this line to your Jekyll site's `_config.yml`:
-
-```yaml
-# theme: owner/name --> Don't forget to remove/comment the gem-based theme option
-remote_theme: "jeffreytse/jekyll-theme-yat"
-```
-
-And then execute:
-
-```bash
-$ bundle
-```
-
-### GitHub Pages without limitation
-
-GitHub Pages runs in `safe` mode and only allows [a set of whitelisted plugins/themes](https://pages.github.com/versions/). **In other words, the third-party gems will not work normally**.
-
-To use the third-party gem in GitHub Pages without limitation:
-
-Here is a GitHub Action named [jekyll-deploy-action](https://github.com/jeffreytse/jekyll-deploy-action) for Jekyll site deployment conveniently. 👍
-
-## Usage
-
-Add or update your available layouts, includes, sass and/or assets.
-
-## Development
-
-To set up your environment to develop this theme, run `bundle install`.
-
-Your theme is setup just like a normal Jekyll site! To test your theme, run `bundle exec jekyll serve` and open your browser at `http://localhost:4000`. This starts a Jekyll server using your theme. Add pages, documents, data, etc. like normal to test your theme's contents. As you make modifications to your theme and to your content, your site will regenerate and you should see the changes in the browser after a refresh, just like normal.
-
-When your theme is released, only the files in `_data`, `_layouts`, `_includes`, `_sass` and `assets` tracked with Git will be bundled.
-To add a custom directory to your theme-gem, please edit the regexp in `jekyll-theme-yat.gemspec` accordingly.
-
-## Contributing
-
-Issues and Pull Requests are greatly appreciated. If you've never contributed to an open source project before I'm more than happy to walk you through how to create a pull request.
-
-You can start by [opening an issue](https://github.com/jeffreytse/jekyll-theme-yat/issues/new) describing the problem that you're looking to resolve and we'll go from there.
-
-## License
-
-This theme is licensed under the [MIT license](https://opensource.org/licenses/mit-license.php) © JeffreyTse.
-
-<!-- External links -->
-
-[jekyll]: https://jekyllrb.com/
-[yat-git-repo]: https://github.com/jeffreytse/jekyll-theme-yat/
-[yat-live-demo]: https://jeffreytse.github.io/jekyll-theme-yat/
-[jekyll-spaceship]: https://github.com/jeffreytse/jekyll-spaceship
-[jekyll-seo-tag]: https://github.com/jekyll/jekyll-seo-tag
-[jekyll-sitemap]: https://github.com/jekyll/jekyll-sitemap
-[jekyll-feed]: https://github.com/jekyll/jekyll-feed
-[highlight-js]: https://github.com/highlightjs/highlight.js
+블로그는 [jekyll-theme-yat](https://github.com/jeffreytse/jekyll-theme-yat)(MIT, © JeffreyTse) 테마를 기반으로 합니다. 라이선스 전문은 [LICENSE.txt](LICENSE.txt)에 있습니다.
