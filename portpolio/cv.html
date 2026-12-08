@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>홍성표 | 이력서 (CV)</title>
+<meta name="description" content="Embedded / Software Developer 홍성표의 이력서">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --accent: #0f8b7d;
+    --ink: #111827;
+    --sub: #4b5563;
+    --muted: #6b7280;
+    --rule: #9ca3af;
+    --sans: "Pretendard Variable", Pretendard, system-ui, -apple-system, sans-serif;
+    --latin: "Montserrat", var(--sans);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #e5e7eb; color: var(--ink); font-family: var(--sans); font-size: 13.5px; line-height: 1.55; word-break: keep-all; }
+  a { color: inherit; }
+
+  /* toolbar */
+  .bar { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    max-width: 210mm; margin: 0 auto; padding: 14px 4px; font-family: var(--latin); font-size: 13px; font-weight: 600; }
+  .bar a { text-decoration: none; color: var(--sub); }
+  .bar a:hover { color: var(--ink); }
+
+
+  /* language switch */
+  html:not([data-lang="en"]) .en, html[data-lang="en"] .ko { display: none !important; }
+  .bar-right { display: flex; align-items: center; gap: 10px; }
+  .lang { display: inline-flex; border: 1px solid #d1d5db; border-radius: 999px; padding: 3px; background: #fff; }
+  .lang button { font: inherit; font-size: 12.5px; cursor: pointer; border: 0; background: transparent; color: var(--sub); border-radius: 999px; padding: 5px 12px; }
+  .lang button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  .bar .print { font: inherit; cursor: pointer; border: 1px solid #111827; background: #111827; color: #fff; border-radius: 999px; padding: 7px 16px; }
+  .bar .print:hover { opacity: .85; }
+  header.cv h1 .sub-en { font-family: var(--latin); font-weight: 600; font-size: 15px; color: var(--muted); letter-spacing: .12em; margin-left: 10px; vertical-align: middle; }
+  html[data-lang="en"] header.cv h1 { font-family: var(--latin); letter-spacing: .01em; }
+
+  /* paper */
+  .paper { max-width: 210mm; min-height: 297mm; margin: 0 auto 40px; background: #fff; padding: 18mm 17mm 16mm;
+    box-shadow: 0 10px 40px -12px rgba(0, 0, 0, .25); }
+
+  header.cv { text-align: center; margin-bottom: 18px; }
+  header.cv h1 { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: .02em; }
+  header.cv .role { margin-top: 2px; font-family: var(--latin); font-weight: 600; color: var(--accent); font-size: 14px; letter-spacing: .04em; }
+  header.cv .contact { margin-top: 8px; color: var(--sub); font-size: 12.5px; display: flex; justify-content: center; flex-wrap: wrap; gap: 2px 14px; }
+  header.cv .contact a { text-decoration: none; }
+  header.cv .contact a:hover { text-decoration: underline; }
+
+  /* section heading: first letters in accent, rule to the right */
+  h2 { display: flex; align-items: baseline; gap: 10px; margin: 20px 0 8px; font-family: var(--latin); font-size: 19px; font-weight: 700; letter-spacing: -.01em; }
+  h2 em { font-style: normal; color: var(--accent); }
+  h2::after { content: ""; flex: 1; border-bottom: 1.2px solid var(--rule); transform: translateY(-4px); }
+
+  .summary { margin: 0; color: var(--sub); }
+
+  .item { margin: 0 0 12px; }
+  .item:last-child { margin-bottom: 0; }
+  .row { display: grid; grid-template-columns: 1fr auto; gap: 0 16px; align-items: baseline; }
+  .row .t { font-weight: 700; font-size: 14px; }
+  .row .place { font-family: var(--latin); font-style: italic; color: var(--accent); font-size: 12px; text-align: right; white-space: nowrap; }
+  .row .sm { font-family: var(--latin); font-size: 10.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--sub); }
+  .row .date { font-family: var(--latin); font-style: italic; color: var(--muted); font-size: 11.5px; text-align: right; white-space: nowrap; }
+  .item ul { margin: 4px 0 0; padding-left: 16px; color: #1f2937; }
+  .item li { margin: 1px 0; }
+  .item li::marker { color: var(--muted); }
+  .item .stack { margin-top: 4px; font-size: 12px; color: var(--muted); }
+  .item .stack b { color: var(--sub); font-weight: 600; }
+  .item a.more { font-weight: 700; text-decoration: none; color: var(--ink); }
+  .item a.more:hover { text-decoration: underline; }
+
+  .skills { display: grid; grid-template-columns: 170px 1fr; gap: 3px 14px; }
+  .skills dt { font-weight: 700; text-align: right; }
+  .skills dd { margin: 0; color: var(--sub); }
+
+  .list { display: grid; grid-template-columns: 84px 1fr auto; gap: 4px 14px; align-items: baseline; }
+  .list .y { font-family: var(--latin); color: var(--muted); font-size: 12px; text-align: right; }
+  .list .w { font-weight: 600; }
+  .list .w small { font-weight: 400; color: var(--muted); margin-left: 6px; }
+  .row .place, .row .date, .list .r { padding-right: 3px; }
+  .list .r { font-family: var(--latin); font-style: italic; color: var(--accent); font-size: 12px; text-align: right; }
+
+  footer.cv { margin-top: 26px; padding-top: 8px; display: flex; justify-content: space-between; font-family: var(--latin); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+
+  /* phone */
+  @media (max-width: 640px) {
+    body { background: #fff; font-size: 13.5px; }
+    .bar { padding: 12px 16px; border-bottom: 1px solid #e5e7eb; background: rgba(255, 255, 255, .92); backdrop-filter: blur(6px); }
+    .paper { min-height: 0; padding: 22px 18px 28px; box-shadow: none; margin: 0; }
+    header.cv h1 { font-size: 26px; }
+    header.cv h1 .sub-en { display: block; margin: 2px 0 0; font-size: 12px; }
+    .bar .print { padding: 7px 12px; }
+    h2 { font-size: 17px; margin-top: 22px; }
+    .row { grid-template-columns: 1fr; }
+    .row .place, .row .date { text-align: left; white-space: normal; }
+    .skills { grid-template-columns: 1fr; gap: 0; }
+    .skills dt { text-align: left; margin-top: 6px; }
+    .list { grid-template-columns: 1fr auto; }
+    .list .y { grid-column: 1 / -1; text-align: left; margin-top: 4px; }
+    footer.cv { flex-direction: column; gap: 2px; }
+  }
+
+  /* print / save as PDF */
+  @page { size: A4; margin: 14mm 15mm; }
+  @media print {
+    body { background: #fff; font-size: 12.5px; }
+    .bar { display: none; }
+    .paper { max-width: none; min-height: 0; margin: 0; padding: 0; box-shadow: none; }
+    .item, .list > * { break-inside: avoid; }
+    h2 { break-after: avoid; }
+    a { text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <a href="./"><span class="ko">← 포트폴리오</span><span class="en">← Portfolio</span></a>
+  <div class="bar-right">
+    <div class="lang" role="group" aria-label="언어 선택 / Language">
+      <button type="button" data-set-lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+    </div>
+    <button class="print" type="button" onclick="window.print()"><span class="ko">PDF로 저장</span><span class="en">Save PDF</span></button>
+  </div>
+</div>
+
+<main class="paper">
+  <header class="cv">
+    <h1><span class="ko">홍성표<span class="sub-en">HONG SUNGPYO</span></span><span class="en">Hong Sungpyo</span></h1>
+    <div class="role">Embedded / Software Developer</div>
+    <div class="contact">
+      <a href="mailto:pwsusc10@gmail.com">pwsusc10@gmail.com</a>
+      <a href="https://github.com/pwsusc10" target="_blank" rel="noopener">github.com/pwsusc10</a>
+      <a href="https://pwsusc10.github.io/portpolio/">pwsusc10.github.io/portpolio</a>
+    </div>
+  </header>
+
+  <h2><span><em>Sum</em>mary</span></h2>
+  <p class="summary ko">STM32·ESP32 기반으로 센서 통신, FreeRTOS Task 설계, UART/DMA 수신, CAN 주기 송신, 장치 GUI를 개발합니다.
+    차량용 유독가스 센서 모듈에서 5종 센서의 수집·검증·상태 진단을 구현하고 Python/Qt 센서 모사 프로그램으로 Fault Handling을 검증했으며,
+    휴대용 드론 탐지기에 탐지 주파수 프로토콜과 가로형 GUI를 추가해 3세트 납품에 반영했습니다.</p>
+  <p class="summary en">Embedded software developer building firmware and device GUIs on STM32 and ESP32: sensor communication, FreeRTOS task design,
+    UART/DMA reception, periodic CAN transmission and on-device displays. Built acquisition, validation and health diagnosis for five gas sensors
+    in a vehicle sensor module and verified its fault handling with a Python/Qt sensor simulator; added a detection-frequency protocol and a
+    landscape GUI to a handheld drone detector, shipped as three delivered units.</p>
+
+  <h2><span><em>Wor</em>k Experience</span></h2>
+  <div class="item">
+    <div class="row"><span class="t"><span class="ko">이비티 주식회사</span><span class="en">EBT Co., Ltd.</span></span><span class="place"><span class="ko">SW 개발</span><span class="en">Software Development</span></span></div>
+    <div class="row"><span class="sm">Software Engineer · Firmware / Device GUI</span><span class="date">2025.10 – <span class="ko">현재</span><span class="en">Present</span></span></div>
+    <ul>
+      <li class="ko">차량용 유독가스 탐지 센서 모듈 펌웨어 개발 (STM32L496, FreeRTOS, UART/DMA, HS-CAN)</li>
+      <li class="en">Firmware for a vehicle toxic-gas sensor module (STM32L496, FreeRTOS, UART/DMA, HS-CAN)</li>
+      <li class="ko">휴대용 드론 탐지기 Display SW 개발 (ESP32-S3, UART 바이너리 프로토콜, TFT GUI)</li>
+      <li class="en">Display software for a handheld drone detector (ESP32-S3, UART binary protocol, TFT GUI)</li>
+    </ul>
+  </div>
+
+  <h2><span><em>Edu</em>cation</span></h2>
+  <div class="item">
+    <div class="row"><span class="t"><span class="ko">아주대학교</span><span class="en">Ajou University</span></span><span class="place">Suwon, Korea</span></div>
+    <div class="row"><span class="sm">B.S. in Software<span class="ko"> · 소프트웨어학과</span></span><span class="date">2018.03 – 2025.02</span></div>
+    <ul>
+      <li class="ko">캡스톤 디자인 <b>TravelMate</b> 인기상 · 코딩 트레이너 멘토링 플랫폼 <b>ClassConnect</b> 두 학기 실서비스 운영</li>
+      <li class="en">Popularity Award, capstone design <b>TravelMate</b> · Ran the coding-trainer mentoring platform <b>ClassConnect</b> in production for two semesters</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><span class="t"><span class="ko">삼성청년 SW·AI 아카데미 (SSAFY)</span><span class="en">Samsung SW·AI Academy for Youth (SSAFY)</span></span><span class="place">Samsung</span></div>
+    <div class="row"><span class="sm">Embedded · IoT · Web Track</span><span class="date">2025.01 – 2025.10</span></div>
+  </div>
+
+  <h2><span><em>Pro</em>jects</span></h2>
+  <div class="item">
+    <div class="row"><span class="t"><a class="more" href="projects/toxic-gas.html"><span class="ko">유독가스 탐지 센서 개발</span><span class="en">Vehicle Toxic-Gas Sensor Module</span></a></span><span class="place"><span class="ko">이비티</span><span class="en">EBT</span></span></div>
+    <div class="row"><span class="sm">SW · Firmware (team of 5)</span><span class="date">2026.01 – 2026.08</span></div>
+    <ul>
+      <li class="ko">CO·HCl·C6H6·NH3·SO2 5종 센서를 센서별 FreeRTOS Task와 UART DMA(Normal)로 독립 수집하고 CRC-16 검증·파싱</li>
+      <li class="en">Collected five gas sensors (CO, HCl, C6H6, NH3, SO2) independently with one FreeRTOS task and UART DMA (Normal mode) per sensor, with CRC-16 validation and parsing</li>
+      <li class="ko">수집 Task와 CAN 송신 Task를 분리해 센서 응답 편차와 무관하게 HS-CAN 1000 ms 주기 유지</li>
+      <li class="en">Separated acquisition tasks from the CAN transmit task, keeping a fixed 1000 ms HS-CAN period regardless of sensor response jitter</li>
+      <li class="ko">실측 응답시간 기반 폴링 주기와 연속 3회 무응답 판정으로 Fault Handling·Fail 값 전송 구현</li>
+      <li class="en">Implemented fault handling with polling periods derived from measured response times and a three-consecutive-timeout rule that sends explicit Fail values</li>
+      <li class="ko">Python/Qt 센서 모사 프로그램으로 무응답·데이터 끊김·CRC 오류를 재현해 검증</li>
+      <li class="en">Built a Python/Qt sensor simulator to reproduce timeouts, truncated frames and CRC errors for verification</li>
+    </ul>
+    <div class="stack"><b>Stack</b> STM32L496 · C · FreeRTOS · UART/DMA · HS-CAN · CRC-16 · Python/Qt</div>
+  </div>
+  <div class="item">
+    <div class="row"><span class="t"><a class="more" href="projects/drone-detector.html"><span class="ko">휴대용 드론 탐지기 개발</span><span class="en">Handheld Drone Detector</span></a></span><span class="place"><span class="ko">이비티 · 3세트 납품</span><span class="en">EBT · 3 units delivered</span></span></div>
+    <div class="row"><span class="sm">SW · Display GUI (team of 2)</span><span class="date">2025.10 – 2026.01</span></div>
+    <ul>
+      <li class="ko">RF Scanner UART 바이너리 프레임(Start/End Flag, Escape, CRC-16) 파싱으로 탐지 주파수 프로토콜 연동</li>
+      <li class="en">Integrated the detection-frequency protocol by parsing the RF scanner's UART binary frames (start/end flags, escaping, CRC-16)</li>
+      <li class="ko">패킷 파싱·UI 상태 변환을 화면 렌더링과 분리하고 2.4인치 TFT 가로형 GUI로 개편</li>
+      <li class="en">Decoupled packet parsing and UI state from rendering, and redesigned the 2.4-inch TFT GUI for landscape layout</li>
+      <li class="ko">전원 인가 직후 초기화 순서 조정으로 부팅 안정성 개선, RF Scanner·Display 구성 3세트 납품</li>
+      <li class="en">Improved boot stability by reordering power-on initialization; shipped three RF scanner + display units</li>
+    </ul>
+    <div class="stack"><b>Stack</b> ESP32-S3 · C/C++ · Arduino · FreeRTOS · UART · TFT_eSPI · Figma</div>
+  </div>
+  <div class="item">
+    <div class="row"><span class="t"><a class="more" href="projects/lora-walkie-talkie.html"><span class="ko">LoRa 워키토키</span><span class="en">LoRa Walkie-Talkie</span></a></span><span class="place">SSAFY</span></div>
+    <div class="row"><span class="sm">SW · Low Power (team of 5)</span><span class="date">2025.08 – 2025.10</span></div>
+    <ul>
+      <li class="ko">Light Sleep과 GPIO 인터럽트 Wake-up으로 대기 전력을 줄이면서 PTT·수신 응답성 유지</li>
+      <li class="en">Cut standby power with Light Sleep and GPIO-interrupt wake-up while keeping push-to-talk and receive responsive</li>
+      <li class="ko">MAX17048(I2C) 배터리 SoC 측정 및 OLED 표시</li>
+      <li class="en">Measured battery state of charge with a MAX17048 (I2C) and showed it on the OLED</li>
+      <li class="ko">GPIO12(MTDI) 부팅 전압 문제를 데이터시트로 추적해 I2S 통신 실패 해결</li>
+      <li class="en">Traced an I2S failure to the GPIO12 (MTDI) boot-strap voltage via the datasheet and fixed it</li>
+    </ul>
+    <div class="stack"><b>Stack</b> ESP32 · ESP-IDF · C/C++ · MAX17048 · I2C · GPIO Interrupt</div>
+  </div>
+  <div class="item">
+    <div class="row"><span class="t"><a class="more" href="projects/classconnect.html">ClassConnect</a></span><span class="place"><span class="ko">아주대학교 · 실서비스</span><span class="en">Ajou University · Production</span></span></div>
+    <div class="row"><span class="sm">Frontend (team of 4)</span><span class="date">2024.05 – 2025.02</span></div>
+    <ul>
+      <li class="ko">멘토링 예약·취소, 클래스·관리자 화면 구현 및 사용자 피드백 기반 예약 흐름 재설계</li>
+      <li class="en">Built mentoring booking/cancellation, class and admin screens, and redesigned the booking flow from user feedback</li>
+      <li class="ko">MSW Mock API·Storybook으로 백엔드와 분리된 개발 환경 구축</li>
+      <li class="en">Set up an MSW mock API and Storybook so the frontend could be built independently of the backend</li>
+      <li class="ko">Sentry + Slack Webhook 오류 모니터링 도입, Critical / Error / Warning 기준으로 운영 대응</li>
+      <li class="en">Introduced Sentry + Slack Webhook error monitoring and triaged incidents as Critical / Error / Warning</li>
+    </ul>
+    <div class="stack"><b>Stack</b> Next.js · React · TypeScript · Storybook · MSW · Sentry</div>
+  </div>
+
+  <h2><span><em>Ski</em>lls</span></h2>
+  <dl class="skills">
+    <dt>Embedded / MCU</dt><dd>STM32, ESP32, ESP32-S3, FreeRTOS</dd>
+    <dt>Communication</dt><dd>UART, DMA, HS-CAN, I2C, CRC-16</dd>
+    <dt>Language / GUI</dt><dd>C, C++, Python, TypeScript, Qt, TFT_eSPI</dd>
+    <dt>Web / Collaboration</dt><dd>React, Next.js, Figma, Storybook, MSW, Sentry, GitHub</dd>
+  </dl>
+
+  <h2><span><em>Awa</em>rds &amp; Certifications</span></h2>
+  <div class="list">
+    <span class="y">2025.09</span><span class="w"><span class="ko">정보처리기사<small>한국산업인력공단</small></span><span class="en">Engineer Information Processing<small>HRD Korea</small></span></span><span class="r">Certification</span>
+    <span class="y">2025.09</span><span class="w">ADsP<small><span class="ko">한국데이터산업진흥원</span><span class="en">Korea Data Agency</span></small></span><span class="r">Certification</span>
+    <span class="y">2025</span><span class="w">CISCO Innovation Challenge<small><span class="ko">Web GUI 개발</span><span class="en">Web GUI</span></small></span><span class="r"><span class="ko">장려상</span><span class="en">Honorable Mention</span></span>
+    <span class="y">2023</span><span class="w"><span class="ko">TravelMate 캡스톤 디자인<small>아주대학교</small></span><span class="en">TravelMate Capstone Design<small>Ajou University</small></span></span><span class="r"><span class="ko">인기상</span><span class="en">Popularity Award</span></span>
+  </div>
+
+  <footer class="cv"><span>Hong Sungpyo · Curriculum Vitae</span><span>pwsusc10.github.io/portpolio</span></footer>
+</main>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var titles = { ko: "홍성표 | 이력서 (CV)", en: "Hong Sungpyo | CV" };
+    function set(lang, save) {
+      if (lang !== "en") lang = "ko";
+      root.setAttribute("data-lang", lang);
+      root.lang = lang;
+      document.title = titles[lang];
+      document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+        b.setAttribute("aria-pressed", String(b.dataset.setLang === lang));
+      });
+      if (save) {
+        try { localStorage.setItem("cv-lang", lang); } catch (e) {}
+        history.replaceState(null, "", lang === "en" ? "?lang=en" : location.pathname);
+      }
+    }
+    var q = new URLSearchParams(location.search).get("lang");
+    var stored = null;
+    try { stored = localStorage.getItem("cv-lang"); } catch (e) {}
+    set(q || stored || "ko", false);
+    document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+      b.addEventListener("click", function () { set(b.dataset.setLang, true); });
+    });
+  })();
+</script>
+</body>
+</html>
